@@ -1,0 +1,100 @@
+run_id,counter_key,counter_name,direction,latitude,longitude,total_missing_hours,days_with_missing_hours,total_duplicate_rows,null_counts,negative_counts
+20251228_180510,1,Aston Quay/Fitzgeralds,IN,,,2,2,0,0,0
+20251228_180510,2,Aston Quay/Fitzgeralds,OUT,,,2,2,0,0,0
+20251228_180510,3,Aston Quay/Fitzgeralds,TOTAL,,,2,2,0,0,0
+20251228_180510,4,Bachelors walk/Bachelors way,IN,,,21,3,0,0,0
+20251228_180510,5,Bachelors walk/Bachelors way,OUT,,,21,3,0,0,0
+20251228_180510,6,Bachelors walk/Bachelors way,TOTAL,,,21,3,0,0,0
+20251228_180510,7,Baggot st lower/Wilton tce inbound,IN,53.33448,-6.24577,29,5,0,0,0
+20251228_180510,8,Baggot st lower/Wilton tce inbound,OUT,53.33448,-6.24577,29,5,0,0,0
+20251228_180510,9,Baggot st lower/Wilton tce inbound,TOTAL,53.33448,-6.24577,29,5,0,0,0
+20251228_180510,10,Baggot st upper/Mespil rd/Bank,IN,53.33385,-6.24469,2,2,0,0,0
+20251228_180510,11,Baggot st upper/Mespil rd/Bank,OUT,53.33385,-6.24469,2,2,0,0,0
+20251228_180510,12,Baggot st upper/Mespil rd/Bank,TOTAL,53.33385,-6.24469,2,2,0,0,0
+20251228_180510,13,Capel st/Mary street,IN,,,2,2,0,0,0
+20251228_180510,14,Capel st/Mary street,OUT,,,2,2,0,0,0
+20251228_180510,15,Capel st/Mary street,TOTAL,,,2,2,0,0,0
+20251228_180510,16,College Green/Bank Of Ireland,IN,,,8,4,0,0,0
+20251228_180510,17,College Green/Bank Of Ireland,OUT,,,8,4,0,0,0
+20251228_180510,18,College Green/Bank Of Ireland,TOTAL,,,8,4,0,0,0
+20251228_180510,19,College Green/Church Lane,IN,,,21,4,0,0,0
+20251228_180510,20,College Green/Church Lane,OUT,,,21,4,0,0,0
+20251228_180510,21,College Green/Church Lane,TOTAL,,,21,4,0,0,0
+20251228_180510,22,College st/Westmoreland st,IN,,,2,2,0,0,0
+20251228_180510,23,College st/Westmoreland st,OUT,,,2,2,0,0,0
+20251228_180510,24,College st/Westmoreland st,TOTAL,,,2,2,0,0,0
+20251228_180510,25,D'olier st/Burgh Quay,IN,,,14,3,0,0,0
+20251228_180510,26,D'olier st/Burgh Quay,OUT,,,14,3,0,0,0
+20251228_180510,27,D'olier st/Burgh Quay,TOTAL,,,14,3,0,0,0
+20251228_180510,28,Dame Street/Londis,IN,,,18,3,0,0,0
+20251228_180510,29,Dame Street/Londis,OUT,,,18,3,0,0,0
+20251228_180510,30,Dame Street/Londis,TOTAL,,,18,3,0,0,0
+20251228_180510,34,Grafton st/Monsoon,IN,,,2,2,0,0,0
+20251228_180510,35,Grafton st/Monsoon,OUT,,,2,2,0,0,0
+20251228_180510,36,Grafton st/Monsoon,TOTAL,,,2,2,0,0,0
+20251228_180510,37,Grafton Street / Nassau Street / Suffolk Street,IN,53.34352,-6.25912,17,7,0,0,0
+20251228_180510,38,Grafton Street / Nassau Street / Suffolk Street,OUT,53.34352,-6.25912,17,7,0,0,0
+20251228_180510,39,Grafton Street / Nassau Street / Suffolk Street,TOTAL,53.34352,-6.25912,17,7,0,0,0
+20251228_180510,40,Grafton Street/CompuB,IN,,,8,3,0,0,0
+20251228_180510,41,Grafton Street/CompuB,OUT,,,8,3,0,0,0
+20251228_180510,42,Grafton Street/CompuB,TOTAL,,,8,3,0,0,0
+20251228_180510,43,Grand Canal st upp/Clanwilliam place,IN,53.33851,-6.2379,2,2,0,0,0
+20251228_180510,44,Grand Canal st upp/Clanwilliam place,OUT,53.33851,-6.2379,2,2,0,0,0
+20251228_180510,45,Grand Canal st upp/Clanwilliam place,TOTAL,53.33851,-6.2379,2,2,0,0,0
+20251228_180510,46,Grand Canal st upp/Clanwilliam place/Google,IN,53.33851,-6.239,2,2,0,0,0
+20251228_180510,47,Grand Canal st upp/Clanwilliam place/Google,OUT,53.33851,-6.239,2,2,0,0,0
+20251228_180510,48,Grand Canal st upp/Clanwilliam place/Google,TOTAL,53.33851,-6.239,2,2,0,0,0
+20251228_180510,49,Henry Street/Coles Lane/Dunnes,IN,,,22,4,0,0,0
+20251228_180510,50,Henry Street/Coles Lane/Dunnes,OUT,,,22,4,0,0,0
+20251228_180510,51,Henry Street/Coles Lane/Dunnes,TOTAL,,,22,4,0,0,0
+20251228_180510,52,Liffey st/Halfpenny Bridge,IN,,,15,3,0,0,0
+20251228_180510,53,Liffey st/Halfpenny Bridge,OUT,,,15,3,0,0,0
+20251228_180510,54,Liffey st/Halfpenny Bridge,TOTAL,,,15,3,0,0,0
+20251228_180510,55,Mary st/Jervis st,IN,,,2,2,0,0,0
+20251228_180510,56,Mary st/Jervis st,OUT,,,2,2,0,0,0
+20251228_180510,57,Mary st/Jervis st,TOTAL,,,2,2,0,0,0
+20251228_180510,64,North Wall Quay/Samuel Beckett bridge East,TOTAL,53.346,-6.24173,2,2,0,0,0
+20251228_180510,65,North Wall Quay/Samuel Beckett bridge East Channel 1,IN,,,2,2,0,0,0
+20251228_180510,66,North Wall Quay/Samuel Beckett bridge East Channel 2,OUT,,,2,2,0,0,0
+20251228_180510,67,North Wall Quay/Samuel Beckett bridge West,IN,53.34748,-6.24132,2,2,0,0,0
+20251228_180510,68,North Wall Quay/Samuel Beckett bridge West,OUT,53.34748,-6.24132,2,2,0,0,0
+20251228_180510,69,North Wall Quay/Samuel Beckett bridge West,TOTAL,53.34748,-6.24132,2,2,0,0,0
+20251228_180510,70,O'Connell St/Parnell St/AIB,IN,,,24,5,0,0,0
+20251228_180510,71,O'Connell St/Parnell St/AIB,OUT,,,24,5,0,0,0
+20251228_180510,72,O'Connell St/Parnell St/AIB,TOTAL,,,24,5,0,0,0
+20251228_180510,73,O'Connell St/Pennys,IN,,,33,4,0,0,0
+20251228_180510,74,O'Connell St/Pennys,OUT,,,33,4,0,0,0
+20251228_180510,75,O'Connell St/Pennys,TOTAL,,,33,4,0,0,0
+20251228_180510,76,O'Connell st/Princes st North,IN,,,11,2,0,0,0
+20251228_180510,77,O'Connell st/Princes st North,OUT,,,11,2,0,0,0
+20251228_180510,78,O'Connell st/Princes st North,TOTAL,,,11,2,0,0,0
+20251228_180510,79,Phibsborough Rd/Enniskerry Road,IN,53.36334,-6.27187,2,2,0,0,0
+20251228_180510,80,Phibsborough Rd/Enniskerry Road,OUT,53.36334,-6.27187,2,2,0,0,0
+20251228_180510,81,Phibsborough Rd/Enniskerry Road,TOTAL,53.36334,-6.27187,2,2,0,0,0
+20251228_180510,82,Richmond st south/Portabello Harbour inbound,IN,53.33034,-6.26427,2,2,0,0,0
+20251228_180510,83,Richmond st south/Portabello Harbour inbound,OUT,53.33034,-6.26427,2,2,0,0,0
+20251228_180510,84,Richmond st south/Portabello Harbour inbound,TOTAL,53.33034,-6.26427,2,2,0,0,0
+20251228_180510,85,Richmond st south/Portabello Harbour outbound,IN,53.33023,-6.26397,2,2,0,0,0
+20251228_180510,86,Richmond st south/Portabello Harbour outbound,OUT,53.33023,-6.26397,2,2,0,0,0
+20251228_180510,87,Richmond st south/Portabello Harbour outbound,TOTAL,53.33023,-6.26397,2,2,0,0,0
+20251228_180510,88,Talbot st/Guineys,IN,,,26,5,0,0,0
+20251228_180510,89,Talbot st/Guineys,OUT,,,26,5,0,0,0
+20251228_180510,90,Talbot st/Guineys,TOTAL,,,26,5,0,0,0
+20251228_180510,91,Talbot st/Murrays Pharmacy,IN,,,80,9,0,0,0
+20251228_180510,92,Talbot st/Murrays Pharmacy,OUT,,,77,8,0,0,0
+20251228_180510,93,Talbot st/Murrays Pharmacy,TOTAL,,,80,9,0,0,0
+20251228_180510,94,Westmoreland Street East/Fleet street,IN,,,1,1,0,0,0
+20251228_180510,95,Westmoreland Street East/Fleet street,OUT,,,1,1,0,0,0
+20251228_180510,96,Westmoreland Street East/Fleet street,TOTAL,,,1,1,0,0,0
+20251228_180510,97,Westmoreland Street West/Carrolls,IN,,,26,3,0,0,0
+20251228_180510,98,Westmoreland Street West/Carrolls,OUT,,,26,3,0,0,0
+20251228_180510,99,Westmoreland Street West/Carrolls,TOTAL,,,26,3,0,0,0
+20251228_180510,31,Dawson Street/Molesworth,IN,,,0,0,0,0,0
+20251228_180510,32,Dawson Street/Molesworth,OUT,,,0,0,0,0,0
+20251228_180510,33,Dawson Street/Molesworth,TOTAL,,,0,0,0,0,0
+20251228_180510,58,Newcomen Bridge/Charleville mall inbound,IN,53.35645,-6.24418,0,0,0,0,0
+20251228_180510,59,Newcomen Bridge/Charleville mall inbound,OUT,53.35645,-6.24418,0,0,0,0,0
+20251228_180510,60,Newcomen Bridge/Charleville mall inbound,TOTAL,53.35645,-6.24418,0,0,0,0,0
+20251228_180510,61,Newcomen Bridge/Charleville mall outbound,IN,53.35648,-6.24418,0,0,0,0,0
+20251228_180510,62,Newcomen Bridge/Charleville mall outbound,OUT,53.35648,-6.24418,0,0,0,0,0
+20251228_180510,63,Newcomen Bridge/Charleville mall outbound,TOTAL,53.35648,-6.24418,0,0,0,0,0
