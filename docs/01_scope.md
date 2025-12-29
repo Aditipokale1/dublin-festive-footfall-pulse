@@ -1,4 +1,4 @@
-# Step 1 — Scope & Success Criteria
+# Step 1 - Scope & Success Criteria
 
 ## Project name
 **Dublin Festive Footfall Pulse**
